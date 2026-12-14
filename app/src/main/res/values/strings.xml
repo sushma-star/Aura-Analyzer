@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aura Analyzer</string>
+    <string name="app_subtitle">Human presence &amp; aura visualization</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_choose_scan">Choose how to scan</string>
+    <string name="home_last_reading">Last reading</string>
+    <string name="home_no_reading">No scans yet — start your first one</string>
+    <string name="home_recent">Recent people</string>
+    <string name="home_view_all">View all</string>
+    <string name="home_total_scans">%1$d scans saved</string>
+
+    <!-- Scan modes -->
+    <string name="mode_touch">Touch scan</string>
+    <string name="mode_touch_desc">Hold your thumb on the pad — reads pressure, steadiness &amp; magnetic field</string>
+    <string name="mode_camera">Camera scan</string>
+    <string name="mode_camera_desc">Starts automatically when a face appears — reads expression, focus &amp; light</string>
+    <string name="mode_nearby">Nearby scan</string>
+    <string name="mode_nearby_desc">Starts when someone comes close to the phone — reads proximity, light &amp; field</string>
+    <string name="sensor_missing">Sensor not available on this phone</string>
+
+    <!-- Touch scan -->
+    <string name="touch_hint_idle">Place and hold your thumb on the pad</string>
+    <string name="touch_hint_scanning">Keep holding… stay relaxed</string>
+    <string name="touch_hint_paused">Finger lifted — touch again to continue</string>
+    <string name="touch_hint_done">Scan complete</string>
+
+    <!-- Camera scan -->
+    <string name="camera_permission_title">Camera access needed</string>
+    <string name="camera_permission_body">Frames are analysed on this phone only. Nothing is uploaded or saved as a photo.</string>
+    <string name="camera_permission_button">Allow camera</string>
+    <string name="camera_looking">Looking for a person…</string>
+    <string name="camera_scanning">Person detected — scanning</string>
+    <string name="camera_lost">Face lost — look at the camera</string>
+    <string name="camera_flip">Switch camera</string>
+    <string name="camera_capture">Capture aura photo</string>
+    <string name="camera_live_aura">Live aura</string>
+    <string name="camera_glow_note">The glow follows your body outline and its colours react live to your expression and stillness. It is a visualization, not a photo of a real aura.</string>
+    <string name="photo_saved">Aura photo saved to gallery</string>
+    <string name="photo_failed">Couldn\'t save the photo</string>
+    <string name="photo_caption">%1$s · %2$d%% positive energy</string>
+    <string name="result_photo">Aura photo</string>
+    <string name="result_save_gallery">Save to gallery</string>
+
+    <!-- Nearby scan -->
+    <string name="nearby_armed">Waiting for someone to come close</string>
+    <string name="nearby_armed_hint">Bring a hand or face near the top of the phone (the proximity sensor is beside the earpiece)</string>
+    <string name="nearby_scanning">Presence detected — scanning</string>
+    <string name="nearby_start_manual">Start manually</string>
+    <string name="nearby_no_sensor">No proximity sensor — use manual start</string>
+    <string name="nearby_distance_near">Near</string>
+    <string name="nearby_distance_far">Far</string>
+
+    <!-- Shared scan -->
+    <string name="scan_progress">%1$d%%</string>
+    <string name="scan_live_readings">Live readings</string>
+    <string name="scan_saving">Saving reading…</string>
+    <string name="back">Back</string>
+
+    <!-- Result -->
+    <string name="result_title">Aura reading</string>
+    <string name="result_symbolic_title">Symbolic aura interpretation</string>
+    <string name="result_symbolic_note">This part is a creative, symbolic visualization generated from the measurements below. It is not a scientific measurement of a spiritual aura, character or health.</string>
+    <string name="result_physical_title">Physical measurements</string>
+    <string name="result_physical_note">Real values read from the phone\'s sensors during the scan.</string>
+    <string name="result_aura_tone">Aura tone</string>
+    <string name="result_strength">Aura strength</string>
+    <string name="result_energy">Energy level</string>
+    <string name="result_colors">Aura colors</string>
+    <string name="result_why">Why these colors</string>
+    <string name="result_reason">%1$s · from %2$s %3$d%%</string>
+    <string name="result_scan_again">Scan again</string>
+    <string name="result_history">History</string>
+    <string name="result_rename">Rename person</string>
+    <string name="result_name_label">Name</string>
+    <string name="result_save">Save</string>
+    <string name="result_not_found">This reading no longer exists</string>
+    <string name="result_primary">Primary</string>
+    <string name="result_secondary">Secondary</string>
+
+    <!-- Tones -->
+    <string name="tone_positive">Positive energy</string>
+    <string name="tone_neutral">Neutral energy</string>
+    <string name="tone_low">Negative energy</string>
+
+    <!-- Verdict -->
+    <string name="verdict_good">Good aura</string>
+    <string name="verdict_good_desc">Positive energy is leading — calm, open and present.</string>
+    <string name="verdict_balanced">Balanced aura</string>
+    <string name="verdict_balanced_desc">Positive and negative energy are almost even.</string>
+    <string name="verdict_bad">Bad aura</string>
+    <string name="verdict_bad_desc">Negative energy is leading right now — restless, tense or low. It can change in minutes.</string>
+    <string name="result_energy_balance">Positive vs negative energy</string>
+    <string name="result_positive">Positive</string>
+    <string name="result_negative">Negative</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="result_tips_good">How to keep this good aura</string>
+    <string name="result_tips_lift">How to lift your aura</string>
+
+    <!-- Tips -->
+    <string name="tip_breathe">Relax your shoulders and take 5 slow breaths — calmness raises positive energy.</string>
+    <string name="tip_smile">Think of something that makes you happy and smile — your smile score lifts the aura.</string>
+    <string name="tip_focus">Look up, open your eyes and take a short break from screens.</string>
+    <string name="tip_stay_present">Stay with the scan till the end — hold steady or keep your face in view.</string>
+    <string name="tip_slow_down">Slow down — keep the phone and your hand still for a few seconds.</string>
+    <string name="tip_more_light">Move to a brighter place or near natural light.</string>
+    <string name="tip_keep_going">Great reading — keep doing what you are doing and scan again later to track it.</string>
+
+    <!-- Aura colors -->
+    <string name="aura_gold">Gold</string>
+    <string name="aura_gold_meaning">Joy, warmth, openness</string>
+    <string name="aura_green">Green</string>
+    <string name="aura_green_meaning">Balance, steadiness, growth</string>
+    <string name="aura_blue">Blue</string>
+    <string name="aura_blue_meaning">Clarity, calm focus</string>
+    <string name="aura_violet">Violet</string>
+    <string name="aura_violet_meaning">Stillness, intuition, inner quiet</string>
+    <string name="aura_orange">Orange</string>
+    <string name="aura_orange_meaning">Vitality, warmth, creativity</string>
+    <string name="aura_red">Red</string>
+    <string name="aura_red_meaning">Intensity, drive, strong activity</string>
+    <string name="aura_pink">Pink</string>
+    <string name="aura_pink_meaning">Gentleness, kindness, affection</string>
+    <string name="aura_indigo">Indigo</string>
+    <string name="aura_indigo_meaning">Depth, rest, reflective mood</string>
+    <string name="aura_white">White</string>
+    <string name="aura_white_meaning">Harmony across every reading</string>
+
+    <!-- Traits -->
+    <string name="trait_calm">calmness</string>
+    <string name="trait_joy">smile</string>
+    <string name="trait_alertness">alertness</string>
+    <string name="trait_presence">presence</string>
+    <string name="trait_intensity">intensity</string>
+    <string name="trait_warmth">light warmth</string>
+    <string name="trait_light">brightness</string>
+
+    <!-- Measurements -->
+    <string name="m_contact_time">Contact time</string>
+    <string name="m_touch_pressure">Touch pressure</string>
+    <string name="m_touch_steadiness">Finger steadiness</string>
+    <string name="m_device_stillness">Device stillness</string>
+    <string name="m_magnetic_field">Magnetic field</string>
+    <string name="m_magnetic_variation">Magnetic variation</string>
+    <string name="m_ambient_light">Ambient light</string>
+    <string name="m_light_change">Light change on approach</string>
+    <string name="m_face_presence">Face in frame</string>
+    <string name="m_smile">Smile probability</string>
+    <string name="m_eyes_open">Eyes open</string>
+    <string name="m_head_stillness">Head stillness</string>
+    <string name="m_scene_brightness">Scene brightness</string>
+    <string name="m_light_warmth">Light warmth</string>
+    <string name="m_proximity_near">Time near the phone</string>
+
+    <string name="unit_seconds">s</string>
+    <string name="unit_percent">%</string>
+    <string name="unit_micro_tesla">µT</string>
+    <string name="unit_lux">lux</string>
+    <string name="unit_cm">cm</string>
+    <string name="unit_none"></string>
+
+    <!-- History -->
+    <string name="history_title">Scan history</string>
+    <string name="history_search">Search by name</string>
+    <string name="history_filter">Scan type</string>
+    <string name="history_filter_all">All scans</string>
+    <string name="history_filter_aura">Aura</string>
+    <string name="history_filter_aura_all">All auras</string>
+    <string name="home_aura_summary">%1$d good · %2$d balanced · %3$d bad</string>
+    <string name="history_empty">No scans match</string>
+    <string name="history_delete_title">Delete this reading?</string>
+    <string name="history_delete_body">%1$s will be removed from history.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="person_default_name">Person %1$d</string>
+    <string name="strength_short">Strength %1$d</string>
+
+    <string name="disclaimer">For reflection and fun. Physical readings come from phone sensors; aura colors and tone are symbolic, not proof of anyone\'s spirit, character or health.</string>
+</resources>
