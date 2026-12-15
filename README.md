@@ -30,3 +30,4 @@ app/src/main/java/com/sushma/auraanalyzer/
 
 Run on a real phone — emulators don't have real proximity/magnetic sensors or face input.
 # Aura-Analyzer
+# Aura-Analyzer
